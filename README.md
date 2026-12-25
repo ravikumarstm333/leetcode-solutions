@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2255-count-prefixes-of-a-given-string](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2735-collecting-chocolates](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/2735-collecting-chocolates) |
 | [2788-split-strings-by-separator](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/2788-split-strings-by-separator) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
@@ -476,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1925-count-square-sum-triples](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/1925-count-square-sum-triples) |
 | [1995-count-special-quadruplets](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/1995-count-special-quadruplets) |
+| [2735-collecting-chocolates](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/2735-collecting-chocolates) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ravikumarstm333/leetcode-solutions/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 ## Heap (Priority Queue)
 |  |
